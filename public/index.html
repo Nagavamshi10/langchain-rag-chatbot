@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+    <head>
+        <title>AI Knowledge Assistant</title>
+        <link rel="stylesheet" href="/src/styles/index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+
+    <body>
+        <main>
+            <div class="background-overlay"></div>
+            <section class="chatbot-container">
+                <div class="chatbot-header">
+                    <div class="header-content">
+                        <div class="status-indicator"></div>
+                        <h1 class="chatbot-title">AI Assistant</h1>
+                        <p class="sub-heading">Your intelligent knowledge companion</p>
+                    </div>
+                </div>
+                <div class="chatbot-conversation-container" id="chatbot-conversation-container">
+                    <div class="welcome-message">
+                        <div class="welcome-icon">🤖</div>
+                        <h3>Welcome! I'm your AI Knowledge Assistant</h3>
+                        <p>Ask me anything about the documents in my knowledge base. I can help you understand complex topics, find specific information, or have detailed conversations about the content.</p>
+                    </div>
+                </div>
+                <form id="form" class="chatbot-input-container">
+                    <div class="input-wrapper">
+                        <input name="user-input" type="text" id="user-input" placeholder="Type your question here..." required>
+                        <button id="submit-btn" class="submit-btn" type="submit">
+                            <svg class="send-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="m22 2-7 20-4-9-9-4Z"/>
+                                <path d="M22 2 11 13"/>
+                            </svg>
+                        </button>
+                    </div>
+                </form>
+            </section>
+        </main>
+        <script src="/src/main.js" type="module"></script>
+    </body>
+</html>
